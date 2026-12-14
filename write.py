@@ -1,0 +1,6 @@
+file=open("student.txt","w")
+file.write("ID=11")
+file.write("\nName=joy")
+file.write("\nDept=IT")
+print("file created and content writed")
+file.close()
